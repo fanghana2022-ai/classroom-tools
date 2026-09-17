@@ -1,0 +1,6 @@
+{
+  "name": "課堂抽籤與分組小幫手",
+  "description": "專為教師設計的課堂隨機抽籤與自動分組工具，支援 CSV 上傳與名單貼上、抽籤音效動畫及多種分組自訂模式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
